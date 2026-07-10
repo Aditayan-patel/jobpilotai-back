@@ -8,7 +8,7 @@ import cors from 'cors';
 import axios from "axios";
 import Razorpay from "razorpay";
 
-const url = `https://jobpilot-ai-backend.onrender.com`;
+const url = `https://jobpilot-ai-backend-1.onrender.com`;
 const interval = 30000;
 
 function reloadWebsite() {
